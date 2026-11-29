@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "389863727470",
+    "firebase_url": "https://quickmart-website-86f55-default-rtdb.firebaseio.com",
+    "project_id": "quickmart-website-86f55",
+    "storage_bucket": "quickmart-website-86f55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389863727470:android:6b9b9c0ad45f67c3d4617f",
+        "android_client_info": {
+          "package_name": "com.quickmart.dropzone.systems"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "389863727470-9p7l4ffjj18b1ng4vjilo4ugocb6a39u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpLafxQyqiSFvOWQYMSM6vNUvqm-bEZ3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "389863727470-9p7l4ffjj18b1ng4vjilo4ugocb6a39u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
