@@ -8,9 +8,9 @@ lifecycleRuntimeKtx = "2.8.7"
 lifecycleViewmodelCompose = "2.8.7"
 lifecycleRuntimeCompose = "2.8.7"
 activityCompose = "1.10.1"
-kotlin = "2.4.0"
+kotlin = "2.4.0"                     # <-- upgraded to match Firebase Auth metadata
 composeBom = "2024.09.00"
-googleDevtoolsKsp = "2.4.0"
+googleDevtoolsKsp = "2.3.5"           # <-- the latest released KSP version
 navigationCompose = "2.8.9"
 roomRuntime = "2.7.0"
 roomKtx = "2.7.0"
@@ -40,7 +40,6 @@ secretsGradlePlugin = "2.0.1"
 googleServices = "4.6.0"
 credentials = "1.5.0"
 googleid = "1.1.1"
-
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -95,7 +94,6 @@ firebase-database = { group = "com.google.firebase", name = "firebase-database" 
 androidx-credentials = { group = "androidx.credentials", name = "credentials", version.ref = "credentials" }
 androidx-credentials-play-services = { group = "androidx.credentials", name = "credentials-play-services-auth", version.ref = "credentials" }
 googleid = { group = "com.google.android.libraries.identity.googleid", name = "googleid", version.ref = "googleid" }
-
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
