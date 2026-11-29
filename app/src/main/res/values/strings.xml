@@ -1,8 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- App name -->
     <string name="app_name">QuickMart</string>
 
-    <!-- Web client ID from the Google Services JSON (used by GoogleAuthManager) -->
+    <!-- Web client ID used by GoogleAuthManager.
+         This must match the **Web client** entry in your google‑services.json. -->
     <string name="web_client_id">
         389863727470-9p7l4ffjj18b1ng4vjilo4ugocb6a39u.apps.googleusercontent.com
     </string>
+
+    <!-- You can add any other string resources that the app uses here. -->
 </resources>
