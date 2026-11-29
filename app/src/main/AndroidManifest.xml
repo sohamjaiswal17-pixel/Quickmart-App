@@ -36,8 +36,5 @@
                     android:scheme="quickmart" />
             </intent-filter>
         </activity>
-
-        <!-- The duplicate INTERNET permission line you added earlier is not needed;
-             the one at the top of the file is sufficient. -->
     </application>
 </manifest>
